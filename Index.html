@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KYRAAN BARBERSHOP</title>
+
+<style>
+* {box-sizing:border-box;margin:0;padding:0}
+
+body {
+  background:#0b0b0b;
+  color:white;
+  font-family:Arial,sans-serif;
+}
+
+header {
+  text-align:center;
+  padding:25px;
+  background:#111;
+  border-bottom:1px solid #947044;
+}
+
+.logo {
+  font-size:32px;
+  font-weight:bold;
+  letter-spacing:4px;
+  color:#d5b17a;
+}
+
+header p {
+  color:#aaa;
+  margin-top:8px;
+  letter-spacing:2px;
+}
+
+.hero {
+  text-align:center;
+  padding:65px 15px;
+  background:radial-gradient(ellipse,#594126,#101010 75%);
+}
+
+.hero h1 {
+  font-size:35px;
+  color:#d5b17a;
+  margin-bottom:15px;
+}
+
+.hero p {line-height:1.8}
+
+.btn {
+  display:inline-block;
+  padding:14px 22px;
+  margin-top:20px;
+  background:#c29a65;
+  color:#111;
+  font-weight:bold;
+  border-radius:7px;
+  text-decoration:none;
+  border:none;
+}
+
+section {
+  padding:35px 18px;
+  max-width:650px;
+  margin:auto;
+}
+
+h2 {
+  text-align:center;
+  color:#d5b17a;
+  margin-bottom:25px;
+}
+
+.services,.masters {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+
+.service,.master {
+  background:#191919;
+  border:1px solid #51402c;
+  border-radius:10px;
+  padding:20px 10px;
+  text-align:center;
+}
+
+.service span {
+  display:block;
+  font-size:28px;
+  margin-bottom:10px;
+}
+
+.master {
+  color:#d5b17a;
+  font-size:17px;
+  font-weight:bold;
+}
+
+.master small {
+  display:block;
+  color:#aaa;
+  margin-top:8px;
+  font-weight:normal;
+}
+
+.booking,.reviews-box {
+  background:#151515;
+  border:1px solid #51402c;
+  border-radius:12px;
+  padding:20px;
+}
+
+label {
+  display:block;
+  margin:16px 0 8px;
+  color:#d5b17a;
+}
+
+input,select,textarea {
+  width:100%;
+  padding:14px;
+  border:1px solid #494038;
+  border-radius:7px;
+  background:#252525;
+  color:white;
+  font-size:16px;
+}
+
+textarea {
+  min-height:100px;
+  resize:vertical;
+}
+
+.submit {
+  width:100%;
+  padding:16px;
+  margin-top:22px;
+  background:#c29a65;
+  color:#111;
+  border:0;
+  border-radius:8px;
+  font-size:16px;
+  font-weight:bold;
+}
+
+.contact {
+  text-align:center;
+  background:#151515;
+  padding:25px;
+  border-radius:10px;
+}
+
+.contact a {
+  display:block;
+  padding:14px;
+  margin:12px 0;
+  border:1px solid #51402c;
+  border-radius:7px;
+  color:#d5b17a;
+  text-decoration:none;
+}
+
+.stars {
+  display:flex;
+  justify-content:center;
+  gap:8px;
+  margin:15px 0;
+}
+
+.stars button {
+  background:none;
+  border:none;
+  color:#555;
+  font-size:35px;
+  cursor:pointer;
+}
+
+.stars button.active {
+  color:#ffc04d;
+}
+
+.review {
+  background:#202020;
+  padding:17px;
+  margin-top:14px;
+  border-radius:9px;
+  border-left:3px solid #c29a65;
+}
+
+.review-name {
+  color:#d5b17a;
+  font-weight:bold;
+}
+
+.review-stars {
+  color:#ffc04d;
+  margin:8px 0;
+  font-size:19px;
+}
+
+.review-text {
+  line-height:1.6;
+  color:#ddd;
+  overflow-wrap:anywhere;
+}
+
+.review-date {
+  color:#888;
+  font-size:12px;
+  margin-top:10px;
+}
+
+footer {
+  text-align:center;
+  padding:25px;
+  color:#777;
+  font-size:12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">KYRAAN</div>
+  <p>BARBERSHOP • BISHKEK</p>
+</header>
+
+<div class="hero">
+  <h1>ТВОЙ СТИЛЬ</h1>
+  <p>
+    Мужские стрижки<br>
+    Королевское бритьё<br>
+    Оформление бороды
+  </p>
+  <a href="#booking" class="btn">ЗАПИСАТЬСЯ</a>
+</div>
+
+<section>
+  <h2>НАШИ УСЛУГИ</h2>
+
+  <div class="services">
+    <div class="service">
+      <span>✂️</span>Мужская стрижка
+    </div>
+    <div class="service">
+      <span>🪒</span>Королевское бритьё
+    </div>
+    <div class="service">
+      <span>✨</span>Чистка лица
+    </div>
+    <div class="service">
+      <span>🧔</span>Оформление бороды
+    </div>
+    <div class="service">
+      <span>💈</span>Химическая завивка
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>НАШИ МАСТЕРА</h2>
+
+  <div class="masters">
+    <div class="master">Аман<small>Мастер барбер</small></div>
+    <div class="master">Азамат<small>Мастер барбер</small></div>
+    <div class="master">Жума<small>Мастер барбер</small></div>
+    <div class="master">Эрнис<small>Мастер барбер</small></div>
+    <div class="master">Нагима<small>Мастер барбер</small></div>
+  </div>
+</section>
+
+<section id="booking">
+  <h2>ОНЛАЙН-ЗАПИСЬ</h2>
+
+  <div class="booking">
+    <form id="bookingForm">
+
+      <label>Ваше имя</label>
+      <input id="name" required placeholder="Введите имя">
+
+      <label>Ваш телефон</label>
+      <input id="phone" type="tel" required
+      placeholder="+996 XXX XXX XXX">
+
+      <label>Выберите услугу</label>
+      <select id="service" required>
+        <option value="">Выберите услугу</option>
+        <option>Мужская стрижка</option>
+        <option>Королевское бритьё</option>
+        <option>Чистка лица</option>
+        <option>Оформление бороды</option>
+        <option>Химическая завивка</option>
+      </select>
+
+      <label>Выберите мастера</label>
+      <select id="master" required>
+        <option value="">Выберите мастера</option>
+        <option>Аман</option>
+        <option>Азамат</option>
+        <option>Жума</option>
+        <option>Эрнис</option>
+        <option>Нагима</option>
+      </select>
+
+      <label>Выберите дату</label>
+      <input type="date" id="date" required>
+
+      <label>Выберите время</label>
+      <select id="time" required>
+        <option value="">Сначала выберите дату</option>
+      </select>
+
+      <button class="submit" type="submit">
+        ЗАПИСАТЬСЯ ЧЕРЕЗ WHATSAPP
+      </button>
+
+    </form>
+  </div>
+</section>
+
+<section id="reviews">
+  <h2>ОТЗЫВЫ КЛИЕНТОВ</h2>
+
+  <div class="reviews-box">
+
+    <p style="text-align:center;color:#aaa">
+      Оцените нашу работу от 1 до 5 звёзд
+    </p>
+
+    <form id="reviewForm">
+
+      <label>Ваше имя</label>
+      <input id="reviewName" maxlength="40"
+      placeholder="Например, Али">
+
+      <label>Ваша оценка</label>
+
+      <div class="stars" id="starPicker">
+        <button type="button" data-star="1">★</button>
+        <button type="button" data-star="2">★</button>
+        <button type="button" data-star="3">★</button>
+        <button type="button" data-star="4">★</button>
+        <button type="button" data-star="5">★</button>
+      </div>
+
+      <label>Ваш отзыв</label>
+      <textarea id="reviewText"
+      maxlength="500"
+      required
+      placeholder="Расскажите о своём посещении..."></textarea>
+
+      <button class="submit" type="submit">
+        ОПУБЛИКОВАТЬ ОТЗЫВ
+      </button>
+
+    </form>
+
+    <h3 style="color:#d5b17a;margin-top:30px">
+      Все отзывы
+    </h3>
+
+    <p id="reviewStatus" style="color:#aaa;margin-top:10px">
+      Загрузка отзывов...
+    </p>
+
+    <div id="reviewList"></div>
+
+  </div>
+</section>
+
+<section>
+  <h2>КОНТАКТЫ</h2>
+
+  <div class="contact">
+    <p>📍 Бишкек, Турусбекова 82</p>
+    <p style="margin-top:12px">🕙 Ежедневно: 10:00–21:00</p>
+
+    <a href="https://wa.me/996508838783">
+      💬 WHATSAPP
+    </a>
+
+    <a href="https://www.instagram.com/barbershop_kyraan/">
+      📸 INSTAGRAM
+    </a>
+
+    <a href="https://2gis.kg/bishkek/geo/70000001000000000">
+      📍 2GIS — НАЙТИ НА КАРТЕ
+    </a>
+  </div>
+</section>
+
+<footer>
+  © 2026 KYRAAN BARBERSHOP
+  <br><br>
+  BISHKEK • KYRGYZSTAN
+</footer>
+
+<script>
+const dateInput = document.getElementById("date");
+const timeSelect = document.getElementById("time");
+
+function localDate(date) {
+  return [
+    date.getFullYear(),
+    String(date.getMonth()+1).padStart(2,"0"),
+    String(date.getDate()).padStart(2,"0")
+  ].join("-");
+}
+
+dateInput.min = localDate(new Date());
+
+function updateTimes() {
+  timeSelect.innerHTML = "";
+  const selected = dateInput.value;
+
+  if (!selected) return;
+
+  const now = new Date();
+  const today = localDate(now);
+  let count = 0;
+
+  for (let m=600; m<=1260; m+=30) {
+    const h = Math.floor(m/60);
+    const min = m%60;
+
+    const value =
+      String(h).padStart(2,"0")+":"+
+      String(min).padStart(2,"0");
+
+    if (selected === today &&
+        m <= now.getHours()*60+now.getMinutes()) {
+      continue;
+    }
+
+    const option = document.createElement("option");
+    option.value = value;
+    option.textContent = value;
+    timeSelect.appendChild(option);
+    count++;
+  }
+
+  if (!count) {
+    timeSelect.innerHTML =
+      '<option value="">Нет доступного времени</option>';
+  }
+}
+
+dateInput.addEventListener("change", updateTimes);
+
+document.getElementById("bookingForm")
+.addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const service = document.getElementById("service").value;
+  const master = document.getElementById("master").value;
+  const date = dateInput.value;
+  const time = timeSelect.value;
+
+  if (!name || !phone || !service || !master || !date || !time) {
+    alert("Заполните все поля!");
+    return;
+  }
+
+  const message =
+`Здравствуйте! Хочу записаться в KYRAAN BARBERSHOP.
+
+Имя: ${name}
+Телефон: ${phone}
+Услуга: ${service}
+Мастер: ${master}
+Дата: ${date}
+Время: ${time}
+
+Пожалуйста, подтвердите запись.`;
+
+  window.open(
+    "https://wa.me/996508838783?text="+
+    encodeURIComponent(message),
+    "_blank"
+  );
+});
+</script>
+
+<!-- ПУБЛИЧНЫЕ ОТЗЫВЫ FIREBASE -->
+
+<script type="module">
+
+import {
+ initializeApp
+} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+
+import {
+ getFirestore,
+ collection,
+ addDoc,
+ query,
+ orderBy,
+ onSnapshot,
+ serverTimestamp
+} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+// ВСТАВЬТЕ СВОЮ КОНФИГУРАЦИЮ FIREBASE
+
+const firebaseConfig = {
+ apiKey: "ВСТАВЬ_API_KEY",
+ authDomain: "ВСТАВЬ_AUTH_DOMAIN",
+ projectId: "ВСТАВЬ_PROJECT_ID",
+ storageBucket: "ВСТАВЬ_STORAGE_BUCKET",
+ messagingSenderId: "ВСТАВЬ_SENDER_ID",
+ appId: "ВСТАВЬ_APP_ID"
+};
+
+const status = document.getElementById("reviewStatus");
+const list = document.getElementById("reviewList");
+
+let db;
+let selectedStars = 0;
+
+try {
+ const app = initializeApp(firebaseConfig);
+ db = getFirestore(app);
+
+ const reviewsRef = collection(db,"reviews");
+ const reviewsQuery = query(
+   reviewsRef,
+   orderBy("createdAt","desc")
+ );
+
+ onSnapshot(reviewsQuery, snapshot => {
+   list.innerHTML = "";
+
+   if (snapshot.empty) {
+     status.textContent = "Пока отзывов нет. Будьте первыми!";
+     return;
+   }
+
+   status.textContent =
+     "Опубликовано отзывов: " + snapshot.size;
+
+   snapshot.forEach(doc => {
+     const r = doc.data();
+
+     const card = document.createElement("div");
+     card.className = "review";
+
+     const name = document.createElement("div");
+     name.className = "review-name";
+     name.textContent = r.name || "Гость";
+
+     const stars = document.createElement("div");
+     stars.className = "review-stars";
+     stars.textContent = "★".repeat(r.stars) +
+                         "☆".repeat(5-r.stars);
+
+     const message = document.createElement("div");
+     message.className = "review-text";
+     message.textContent = r.text;
+
+     card.append(name,stars,message);
+     list.appendChild(card);
+   });
+
+ }, error => {
+   status.textContent = "Не удалось загрузить отзывы.";
+   console.error(error);
+ });
+
+} catch(error) {
+ status.textContent =
+   "Сначала подключите Firebase.";
+ console.error(error);
+}
+
+// Выбор звёзд
+
+document.querySelectorAll("#starPicker button")
+.forEach(button => {
+ button.addEventListener("click", () => {
+   selectedStars = Number(button.dataset.star);
+
+   document.querySelectorAll("#starPicker button")
+   .forEach(b => {
+     b.classList.toggle(
+       "active",
+       Number(b.dataset.star) <= selectedStars
+     );
+   });
+ });
+});
+
+// Публикация отзыва
+
+document.getElementById("reviewForm")
+.addEventListener("submit", async e => {
+ e.preventDefault();
+
+ if (!db) {
+   alert("Сначала необходимо подключить Firebase.");
+   return;
+ }
+
+ const name = document.getElementById("reviewName")
+ .value.trim();
+
+ const text = document.getElementById("reviewText")
+ .value.trim();
+
+ if (!selectedStars) {
+   alert("Поставьте оценку звёздами!");
+   return;
+ }
+
+ if (!text) {
+   alert("Напишите отзыв!");
+   return;
+ }
+
+ const submit = e.target.querySelector("button[type=submit]");
+ submit.disabled = true;
+ submit.textContent = "ПУБЛИКАЦИЯ...";
+
+ try {
+   await addDoc(collection(db,"reviews"), {
+     name: name || "Гость",
+     stars: selectedStars,
+     text: text,
+     createdAt: serverTimestamp()
+   });
+
+   alert("Спасибо! Ваш отзыв опубликован.");
+
+   e.target.reset();
+   selectedStars = 0;
+
+   document.querySelectorAll("#starPicker button")
+   .forEach(b => b.classList.remove("active"));
+
+ } catch(error) {
+   alert("Не удалось опубликовать отзыв. Проверьте подключение.");
+   console.error(error);
+ } finally {
+   submit.disabled = false;
+   submit.textContent = "ОПУБЛИКОВАТЬ ОТЗЫВ";
+ }
+});
+
+</script>
+
+</body>
+  </html><!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KYRAAN BARBERSHOP</title>
+
+<style>
+* {box-sizing:border-box;margin:0;padding:0}
+
+body {
+  background:#0b0b0b;
+  color:white;
+  font-family:Arial,sans-serif;
+}
+
+header {
+  text-align:center;
+  padding:25px;
+  background:#111;
+  border-bottom:1px solid #947044;
+}
+
+.logo {
+  font-size:32px;
+  font-weight:bold;
+  letter-spacing:4px;
+  color:#d5b17a;
+}
+
+header p {
+  color:#aaa;
+  margin-top:8px;
+  letter-spacing:2px;
+}
+
+.hero {
+  text-align:center;
+  padding:65px 15px;
+  background:radial-gradient(ellipse,#594126,#101010 75%);
+}
+
+.hero h1 {
+  font-size:35px;
+  color:#d5b17a;
+  margin-bottom:15px;
+}
+
+.hero p {line-height:1.8}
+
+.btn {
+  display:inline-block;
+  padding:14px 22px;
+  margin-top:20px;
+  background:#c29a65;
+  color:#111;
+  font-weight:bold;
+  border-radius:7px;
+  text-decoration:none;
+  border:none;
+}
+
+section {
+  padding:35px 18px;
+  max-width:650px;
+  margin:auto;
+}
+
+h2 {
+  text-align:center;
+  color:#d5b17a;
+  margin-bottom:25px;
+}
+
+.services,.masters {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+
+.service,.master {
+  background:#191919;
+  border:1px solid #51402c;
+  border-radius:10px;
+  padding:20px 10px;
+  text-align:center;
+}
+
+.service span {
+  display:block;
+  font-size:28px;
+  margin-bottom:10px;
+}
+
+.master {
+  color:#d5b17a;
+  font-size:17px;
+  font-weight:bold;
+}
+
+.master small {
+  display:block;
+  color:#aaa;
+  margin-top:8px;
+  font-weight:normal;
+}
+
+.booking,.reviews-box {
+  background:#151515;
+  border:1px solid #51402c;
+  border-radius:12px;
+  padding:20px;
+}
+
+label {
+  display:block;
+  margin:16px 0 8px;
+  color:#d5b17a;
+}
+
+input,select,textarea {
+  width:100%;
+  padding:14px;
+  border:1px solid #494038;
+  border-radius:7px;
+  background:#252525;
+  color:white;
+  font-size:16px;
+}
+
+textarea {
+  min-height:100px;
+  resize:vertical;
+}
+
+.submit {
+  width:100%;
+  padding:16px;
+  margin-top:22px;
+  background:#c29a65;
+  color:#111;
+  border:0;
+  border-radius:8px;
+  font-size:16px;
+  font-weight:bold;
+}
+
+.contact {
+  text-align:center;
+  background:#151515;
+  padding:25px;
+  border-radius:10px;
+}
+
+.contact a {
+  display:block;
+  padding:14px;
+  margin:12px 0;
+  border:1px solid #51402c;
+  border-radius:7px;
+  color:#d5b17a;
+  text-decoration:none;
+}
+
+.stars {
+  display:flex;
+  justify-content:center;
+  gap:8px;
+  margin:15px 0;
+}
+
+.stars button {
+  background:none;
+  border:none;
+  color:#555;
+  font-size:35px;
+  cursor:pointer;
+}
+
+.stars button.active {
+  color:#ffc04d;
+}
+
+.review {
+  background:#202020;
+  padding:17px;
+  margin-top:14px;
+  border-radius:9px;
+  border-left:3px solid #c29a65;
+}
+
+.review-name {
+  color:#d5b17a;
+  font-weight:bold;
+}
+
+.review-stars {
+  color:#ffc04d;
+  margin:8px 0;
+  font-size:19px;
+}
+
+.review-text {
+  line-height:1.6;
+  color:#ddd;
+  overflow-wrap:anywhere;
+}
+
+.review-date {
+  color:#888;
+  font-size:12px;
+  margin-top:10px;
+}
+
+footer {
+  text-align:center;
+  padding:25px;
+  color:#777;
+  font-size:12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">KYRAAN</div>
+  <p>BARBERSHOP • BISHKEK</p>
+</header>
+
+<div class="hero">
+  <h1>ТВОЙ СТИЛЬ</h1>
+  <p>
+    Мужские стрижки<br>
+    Королевское бритьё<br>
+    Оформление бороды
+  </p>
+  <a href="#booking" class="btn">ЗАПИСАТЬСЯ</a>
+</div>
+
+<section>
+  <h2>НАШИ УСЛУГИ</h2>
+
+  <div class="services">
+    <div class="service">
+      <span>✂️</span>Мужская стрижка
+    </div>
+    <div class="service">
+      <span>🪒</span>Королевское бритьё
+    </div>
+    <div class="service">
+      <span>✨</span>Чистка лица
+    </div>
+    <div class="service">
+      <span>🧔</span>Оформление бороды
+    </div>
+    <div class="service">
+      <span>💈</span>Химическая завивка
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>НАШИ МАСТЕРА</h2>
+
+  <div class="masters">
+    <div class="master">Аман<small>Мастер барбер</small></div>
+    <div class="master">Азамат<small>Мастер барбер</small></div>
+    <div class="master">Жума<small>Мастер барбер</small></div>
+    <div class="master">Эрнис<small>Мастер барбер</small></div>
+    <div class="master">Нагима<small>Мастер барбер</small></div>
+  </div>
+</section>
+
+<section id="booking">
+  <h2>ОНЛАЙН-ЗАПИСЬ</h2>
+
+  <div class="booking">
+    <form id="bookingForm">
+
+      <label>Ваше имя</label>
+      <input id="name" required placeholder="Введите имя">
+
+      <label>Ваш телефон</label>
+      <input id="phone" type="tel" required
+      placeholder="+996 XXX XXX XXX">
+
+      <label>Выберите услугу</label>
+      <select id="service" required>
+        <option value="">Выберите услугу</option>
+        <option>Мужская стрижка</option>
+        <option>Королевское бритьё</option>
+        <option>Чистка лица</option>
+        <option>Оформление бороды</option>
+        <option>Химическая завивка</option>
+      </select>
+
+      <label>Выберите мастера</label>
+      <select id="master" required>
+        <option value="">Выберите мастера</option>
+        <option>Аман</option>
+        <option>Азамат</option>
+        <option>Жума</option>
+        <option>Эрнис</option>
+        <option>Нагима</option>
+      </select>
+
+      <label>Выберите дату</label>
+      <input type="date" id="date" required>
+
+      <label>Выберите время</label>
+      <select id="time" required>
+        <option value="">Сначала выберите дату</option>
+      </select>
+
+      <button class="submit" type="submit">
+        ЗАПИСАТЬСЯ ЧЕРЕЗ WHATSAPP
+      </button>
+
+    </form>
+  </div>
+</section>
+
+<section id="reviews">
+  <h2>ОТЗЫВЫ КЛИЕНТОВ</h2>
+
+  <div class="reviews-box">
+
+    <p style="text-align:center;color:#aaa">
+      Оцените нашу работу от 1 до 5 звёзд
+    </p>
+
+    <form id="reviewForm">
+
+      <label>Ваше имя</label>
+      <input id="reviewName" maxlength="40"
+      placeholder="Например, Али">
+
+      <label>Ваша оценка</label>
+
+      <div class="stars" id="starPicker">
+        <button type="button" data-star="1">★</button>
+        <button type="button" data-star="2">★</button>
+        <button type="button" data-star="3">★</button>
+        <button type="button" data-star="4">★</button>
+        <button type="button" data-star="5">★</button>
+      </div>
+
+      <label>Ваш отзыв</label>
+      <textarea id="reviewText"
+      maxlength="500"
+      required
+      placeholder="Расскажите о своём посещении..."></textarea>
+
+      <button class="submit" type="submit">
+        ОПУБЛИКОВАТЬ ОТЗЫВ
+      </button>
+
+    </form>
+
+    <h3 style="color:#d5b17a;margin-top:30px">
+      Все отзывы
+    </h3>
+
+    <p id="reviewStatus" style="color:#aaa;margin-top:10px">
+      Загрузка отзывов...
+    </p>
+
+    <div id="reviewList"></div>
+
+  </div>
+</section>
+
+<section>
+  <h2>КОНТАКТЫ</h2>
+
+  <div class="contact">
+    <p>📍 Бишкек, Турусбекова 82</p>
+    <p style="margin-top:12px">🕙 Ежедневно: 10:00–21:00</p>
+
+    <a href="https://wa.me/996508838783">
+      💬 WHATSAPP
+    </a>
+
+    <a href="https://www.instagram.com/barbershop_kyraan/">
+      📸 INSTAGRAM
+    </a>
+
+    <a href="https://2gis.kg/bishkek/geo/70000001000000000">
+      📍 2GIS — НАЙТИ НА КАРТЕ
+    </a>
+  </div>
+</section>
+
+<footer>
+  © 2026 KYRAAN BARBERSHOP
+  <br><br>
+  BISHKEK • KYRGYZSTAN
+</footer>
+
+<script>
+const dateInput = document.getElementById("date");
+const timeSelect = document.getElementById("time");
+
+function localDate(date) {
+  return [
+    date.getFullYear(),
+    String(date.getMonth()+1).padStart(2,"0"),
+    String(date.getDate()).padStart(2,"0")
+  ].join("-");
+}
+
+dateInput.min = localDate(new Date());
+
+function updateTimes() {
+  timeSelect.innerHTML = "";
+  const selected = dateInput.value;
+
+  if (!selected) return;
+
+  const now = new Date();
+  const today = localDate(now);
+  let count = 0;
+
+  for (let m=600; m<=1260; m+=30) {
+    const h = Math.floor(m/60);
+    const min = m%60;
+
+    const value =
+      String(h).padStart(2,"0")+":"+
+      String(min).padStart(2,"0");
+
+    if (selected === today &&
+        m <= now.getHours()*60+now.getMinutes()) {
+      continue;
+    }
+
+    const option = document.createElement("option");
+    option.value = value;
+    option.textContent = value;
+    timeSelect.appendChild(option);
+    count++;
+  }
+
+  if (!count) {
+    timeSelect.innerHTML =
+      '<option value="">Нет доступного времени</option>';
+  }
+}
+
+dateInput.addEventListener("change", updateTimes);
+
+document.getElementById("bookingForm")
+.addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const service = document.getElementById("service").value;
+  const master = document.getElementById("master").value;
+  const date = dateInput.value;
+  const time = timeSelect.value;
+
+  if (!name || !phone || !service || !master || !date || !time) {
+    alert("Заполните все поля!");
+    return;
+  }
+
+  const message =
+`Здравствуйте! Хочу записаться в KYRAAN BARBERSHOP.
+
+Имя: ${name}
+Телефон: ${phone}
+Услуга: ${service}
+Мастер: ${master}
+Дата: ${date}
+Время: ${time}
+
+Пожалуйста, подтвердите запись.`;
+
+  window.open(
+    "https://wa.me/996508838783?text="+
+    encodeURIComponent(message),
+    "_blank"
+  );
+});
+</script>
+
+<!-- ПУБЛИЧНЫЕ ОТЗЫВЫ FIREBASE -->
+
+<script type="module">
+
+import {
+ initializeApp
+} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+
+import {
+ getFirestore,
+ collection,
+ addDoc,
+ query,
+ orderBy,
+ onSnapshot,
+ serverTimestamp
+} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+// ВСТАВЬТЕ СВОЮ КОНФИГУРАЦИЮ FIREBASE
+
+const firebaseConfig = {
+ apiKey: "ВСТАВЬ_API_KEY",
+ authDomain: "ВСТАВЬ_AUTH_DOMAIN",
+ projectId: "ВСТАВЬ_PROJECT_ID",
+ storageBucket: "ВСТАВЬ_STORAGE_BUCKET",
+ messagingSenderId: "ВСТАВЬ_SENDER_ID",
+ appId: "ВСТАВЬ_APP_ID"
+};
+
+const status = document.getElementById("reviewStatus");
+const list = document.getElementById("reviewList");
+
+let db;
+let selectedStars = 0;
+
+try {
+ const app = initializeApp(firebaseConfig);
+ db = getFirestore(app);
+
+ const reviewsRef = collection(db,"reviews");
+ const reviewsQuery = query(
+   reviewsRef,
+   orderBy("createdAt","desc")
+ );
+
+ onSnapshot(reviewsQuery, snapshot => {
+   list.innerHTML = "";
+
+   if (snapshot.empty) {
+     status.textContent = "Пока отзывов нет. Будьте первыми!";
+     return;
+   }
+
+   status.textContent =
+     "Опубликовано отзывов: " + snapshot.size;
+
+   snapshot.forEach(doc => {
+     const r = doc.data();
+
+     const card = document.createElement("div");
+     card.className = "review";
+
+     const name = document.createElement("div");
+     name.className = "review-name";
+     name.textContent = r.name || "Гость";
+
+     const stars = document.createElement("div");
+     stars.className = "review-stars";
+     stars.textContent = "★".repeat(r.stars) +
+                         "☆".repeat(5-r.stars);
+
+     const message = document.createElement("div");
+     message.className = "review-text";
+     message.textContent = r.text;
+
+     card.append(name,stars,message);
+     list.appendChild(card);
+   });
+
+ }, error => {
+   status.textContent = "Не удалось загрузить отзывы.";
+   console.error(error);
+ });
+
+} catch(error) {
+ status.textContent =
+   "Сначала подключите Firebase.";
+ console.error(error);
+}
+
+// Выбор звёзд
+
+document.querySelectorAll("#starPicker button")
+.forEach(button => {
+ button.addEventListener("click", () => {
+   selectedStars = Number(button.dataset.star);
+
+   document.querySelectorAll("#starPicker button")
+   .forEach(b => {
+     b.classList.toggle(
+       "active",
+       Number(b.dataset.star) <= selectedStars
+     );
+   });
+ });
+});
+
+// Публикация отзыва
+
+document.getElementById("reviewForm")
+.addEventListener("submit", async e => {
+ e.preventDefault();
+
+ if (!db) {
+   alert("Сначала необходимо подключить Firebase.");
+   return;
+ }
+
+ const name = document.getElementById("reviewName")
+ .value.trim();
+
+ const text = document.getElementById("reviewText")
+ .value.trim();
+
+ if (!selectedStars) {
+   alert("Поставьте оценку звёздами!");
+   return;
+ }
+
+ if (!text) {
+   alert("Напишите отзыв!");
+   return;
+ }
+
+ const submit = e.target.querySelector("button[type=submit]");
+ submit.disabled = true;
+ submit.textContent = "ПУБЛИКАЦИЯ...";
+
+ try {
+   await addDoc(collection(db,"reviews"), {
+     name: name || "Гость",
+     stars: selectedStars,
+     text: text,
+     createdAt: serverTimestamp()
+   });
+
+   alert("Спасибо! Ваш отзыв опубликован.");
+
+   e.target.reset();
+   selectedStars = 0;
+
+   document.querySelectorAll("#starPicker button")
+   .forEach(b => b.classList.remove("active"));
+
+ } catch(error) {
+   alert("Не удалось опубликовать отзыв. Проверьте подключение.");
+   console.error(error);
+ } finally {
+   submit.disabled = false;
+   submit.textContent = "ОПУБЛИКОВАТЬ ОТЗЫВ";
+ }
+});
+
+</script>
+
+</body>
+  </html>
